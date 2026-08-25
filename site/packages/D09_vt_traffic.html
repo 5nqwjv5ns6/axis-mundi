@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 9 — VT Traffic Analysis Report + Spec</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+<h2>Criteria of record (with amendment history)</h2>
+<table><tr><th>Criterion</th><th>BOD clause</th>
+<th>Amendment trail</th><th>Value</th><th>Limit</th>
+<th>Verdict</th></tr>
+<tr><td>D-4 VT metrics</td>
+<td>BOD §8 (VT metrics)</td><td>D-046/D-047 (dual-rate population; office-high stack; perimeter banks)</td><td>>=12% HC5, <=30 s</td>
+<td>BOD §8</td><td>PASS</td></tr>
+</table>
+
+<h2>Method</h2>
+<div>CIBSE up-peak round-trip (S/H exact formulae, BM-14-1 benchmarked vs So & Al-Sharif) on the dual-rate population; double-deck shuttles to 375/750/1,125 m sky lobbies; rope-mode separation by taut-cable f = (1/2L)sqrt(T/m).</div>
+
+<h2>Result</h2>
+<div>Every group >= 12% HC5 and <= 30 s interval (BOD §8) — tables below. Spec: hoistway dimensions per S-401 banks; storm-mode protocol per PBWD C7.2 (D-041).</div>
+
+
+<h2>Local groups (per subzone)</h2>
+<table><tr><th>zone</th><th>subzones</th><th>cars/sub</th><th>HC5 %</th><th>interval s</th></tr>
+<tr>
+<td>1</td>
+<td>7</td>
+<td>21</td>
+<td>12.5</td>
+<td>7.0</td></tr><tr>
+<td>2</td>
+<td>7</td>
+<td>8</td>
+<td>13.4</td>
+<td>17.6</td></tr><tr>
+<td>3</td>
+<td>7</td>
+<td>7</td>
+<td>12.5</td>
+<td>19.9</td></tr><tr>
+<td>4</td>
+<td>3</td>
+<td>5</td>
+<td>13.6</td>
+<td>28.2</td></tr></table>
+
+<h2>Double-deck shuttle groups</h2>
+<table><tr><th>sky lobby [m]</th><th>cars</th><th>HC5 %</th><th>interval s</th></tr>
+<tr>
+<td>375</td>
+<td>31</td>
+<td>12.1</td>
+<td>5.6</td></tr><tr>
+<td>750</td>
+<td>42</td>
+<td>12.0</td>
+<td>5.9</td></tr><tr>
+<td>1125</td>
+<td>16</td>
+<td>12.7</td>
+<td>20.2</td></tr></table>
+
+
+<figure><img src="../assets/figures/FIG-M14-1_vt_core.png">
+<figcaption>FIG-M14-1 — VT sizing + core loop</figcaption></figure>
+
+
+<div class="tier"><b>Honesty-tier notes:</b> Office VT-sizing rate 15 m²/p is class-D pending the CIBSE-table acquisition (D-045).</div>
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>

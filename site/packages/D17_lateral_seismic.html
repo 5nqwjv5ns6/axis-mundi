@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 17 — Lateral Analysis — Seismic (RSA + NLRHA)</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+<h2>Criteria of record (with amendment history)</h2>
+<table><tr><th>Criterion</th><th>BOD clause</th>
+<th>Amendment trail</th><th>Value</th><th>Limit</th>
+<th>Verdict</th></tr>
+<tr><td>P-6 mean drift</td>
+<td>BOD §7 P-6</td><td>original (LATBSDC acceptance set)</td><td>0.0022</td>
+<td><= 0.03</td><td>PASS</td></tr><tr><td>P-6 residual</td>
+<td>BOD §7 P-6</td><td>original (LATBSDC acceptance set)</td><td>0.00032</td>
+<td><= 0.01</td><td>PASS</td></tr><tr><td>P-6 CB rotation</td>
+<td>BOD §7 P-6</td><td>original (LATBSDC acceptance set)</td><td>0.00069 rad</td>
+<td><= 0.06</td><td>PASS</td></tr>
+</table>
+
+<h2>Method</h2>
+<div>M06: ASCE 7-22 MRSA (CQC, ±5% accidental torsion, RG 1.92 missing mass, scaled 100% V_ELF, omega_v = 1.5 demand-side) + MCE_R NLRHA on the M07(c) fiber macro with the D-047 sprung boundary, D-039 admitted synthetics (4-part admission gate), M09 staged initial state, measured sprung Rayleigh anchor.</div>
+
+<h2>Result</h2>
+<div>All P-6 flags green both axes (table); S6 fixed-base suites labeled ancestors.</div>
+
+
+
+<figure><img src="../assets/figures/FIG-M06-1_spectrum_modes.png">
+<figcaption>FIG-M06-1 — Spectra + modal periods</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M06-2_shear_envelopes.png">
+<figcaption>FIG-M06-2 — Shear envelope truth table</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M06-3_lockin_scan.png">
+<figcaption>FIG-M06-3 — Lock-in sensitivity scan</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-S10-NLRHA_acceptance.png">
+<figcaption>FIG-S10-NLRHA — NLRHA MCE_R acceptance table</figcaption></figure>
+
+
+<div class="tier"><b>Honesty-tier notes:</b> Synthetics are Tier-2-anchored (AS16/KS06 duration band) generated records — never presented as recorded motions (D-027/D-039).</div>
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>

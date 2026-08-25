@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 20 — Damping System Design Report</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+<h2>Criteria of record (with amendment history)</h2>
+<table><tr><th>Criterion</th><th>BOD clause</th>
+<th>Amendment trail</th><th>Value</th><th>Limit</th>
+<th>Verdict</th></tr>
+<tr><td>P-13 one-tank-out</td>
+<td>BOD §7 P-13 (added D-035)</td><td>D-035 (outage margins one-tank-out / array-out / Row-1)</td><td>22.2 milli-g</td>
+<td><= 23.0</td><td>PASS</td></tr><tr><td>P-13 TSD-array-out</td>
+<td>BOD §7 P-13 (added D-035)</td><td>D-035 (outage margins one-tank-out / array-out / Row-1)</td><td>29.7 milli-g</td>
+<td>reported</td><td>REPORTED</td></tr>
+</table>
+
+<h2>Method</h2>
+<div>M13: crown TSD array (2,600 t class, 5/6 redundancy) + distributed viscous bands at 387/750/1125 m; earned zeta from Tier-1 TMD theory at the sprung modal mass; MCE inherent floor per LATBSDC.</div>
+
+<h2>Result</h2>
+<div>Earned zeta 0.0469; 1-yr accel 21.7 milli-g. Construction-phase commissioning is a REQUIREMENT (AS-033/D-050): distributed bands <= 100 m behind construction; temporary tuned tanks from 1,100 m.</div>
+
+
+
+<figure><img src="../assets/figures/FIG-M13-1_pareto.png">
+<figcaption>FIG-M13-1 — Loop-1 Pareto</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M13-2_tornado.png">
+<figcaption>FIG-M13-2 — Lever tornado</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M13-3_stack_tradeoff.png">
+<figcaption>FIG-M13-3 — Stack x occupied-top tradeoff</figcaption></figure>
+
+
+<div class="tier"><b>Honesty-tier notes:</b> Device properties verified at OV-5 (damper tests + AS-033 tank re-tuning verification).</div>
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>

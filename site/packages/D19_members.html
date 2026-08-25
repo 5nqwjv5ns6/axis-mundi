@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 19 — Member Design Package (full DCR registry)</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+<h2>Criteria of record (with amendment history)</h2>
+<table><tr><th>Criterion</th><th>BOD clause</th>
+<th>Amendment trail</th><th>Value</th><th>Limit</th>
+<th>Verdict</th></tr>
+<tr><td>P-1 member strength</td>
+<td>BOD §7 P-1</td><td>original</td><td>0.845</td>
+<td><= 1.00</td><td>PASS</td></tr>
+</table>
+
+<h2>Method</h2>
+<div>M11 checkers: strain-compatibility P-M (ACI 318-19 stress block, phi per 21.2.2), wall shear 18.10.4 (phi 0.60, sqrt(f'c) cap), coupling beams 18.10.7.4, SRC AISC I2, AISC H1 biaxial; demands: staged gravity envelope + sprung ESWL both baselines + refreshed seismic; ±20% shear split carried.</div>
+
+<h2>Result</h2>
+<div>6,848 elements; max DCR 0.845 at CW0-S126 (PM, 1.2D+1.0L+1.0WY); p50 0.486 / p95 0.721; 100% coverage (every element carries a governing check — registry CHK rows).</div>
+
+
+<h2>DCR by element family (governing check per element)</h2>
+<table><tr><th>family</th><th>n</th><th>max DCR</th><th>mean DCR</th></tr>
+<tr>
+<td>CW</td>
+<td>1296</td>
+<td>0.845</td>
+<td>0.502</td></tr><tr>
+<td>MC</td>
+<td>2776</td>
+<td>0.756</td>
+<td>0.438</td></tr><tr>
+<td>PW</td>
+<td>2776</td>
+<td>0.831</td>
+<td>0.490</td></tr></table>
+
+
+<figure><img src="../assets/figures/FIG-M11-1_dcr_histogram.png">
+<figcaption>FIG-M11-1 — DCR distribution</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M11-2_resize_trajectory.png">
+<figcaption>FIG-M11-2 — Resize trajectory</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-S10-DCRH_dcr_histogram.png">
+<figcaption>FIG-S10-DCRH — element DCR histogram, consolidated pass</figcaption></figure>
+
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>

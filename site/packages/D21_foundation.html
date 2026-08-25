@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 21 — Foundation Design Report</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+<h2>Criteria of record (with amendment history)</h2>
+<table><tr><th>Criterion</th><th>BOD clause</th>
+<th>Amendment trail</th><th>Value</th><th>Limit</th>
+<th>Verdict</th></tr>
+<tr><td>P-7 distortion</td>
+<td>BOD §7 P-7</td><td>D-044 (distortion ≤ 1/1000 + tilt ≤ 1/2000 governing; total = REPORTED index; EC7-H/Skempton-MacDonald/Zhang&Ng/Poulos/CPRF sources)</td><td>~0 (in-footprint)</td>
+<td><= 1/1000</td><td>PASS</td></tr><tr><td>P-7 tilt</td>
+<td>BOD §7 P-7</td><td>D-044 (distortion ≤ 1/1000 + tilt ≤ 1/2000 governing; total = REPORTED index; EC7-H/Skempton-MacDonald/Zhang&Ng/Poulos/CPRF sources)</td><td>1/21,329</td>
+<td><= 1/2000</td><td>PASS</td></tr><tr><td>P-7 total settlement</td>
+<td>BOD §7 P-7</td><td>D-044 (distortion ≤ 1/1000 + tilt ≤ 1/2000 governing; total = REPORTED index; EC7-H/Skempton-MacDonald/Zhang&Ng/Poulos/CPRF sources)</td><td>248 mm (lower-bound)</td>
+<td>REPORTED index</td><td>REPORTED</td></tr>
+</table>
+
+<h2>Method</h2>
+<div>M12: Randolph & Wroth barrette stiffness (canonical r_m), interaction alpha, equivalent-pier floor, Kirchhoff raft on springs with EXACT rigid-patch constraint, superstructure condensation (measured near-rigid footprint) — G3-R computed-interaction basis (D-043 B-4 pre-registered rule).</div>
+
+<h2>Result</h2>
+<div>Central total 176 mm / lower-bound 248 mm; in-footprint distortion ~0; tilt 1/21,329 (lower-bound); capacity sum-utilization 0.725; no tension under 0.9D-W. Interface consequence per SPEC-32-SI (250 mm class).</div>
+
+
+
+<figure><img src="../assets/figures/FIG-M12-1_settlement_bowl.png">
+<figcaption>FIG-M12-1 — Settlement bowl</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M12-2_barrette_utilization.png">
+<figcaption>FIG-M12-2 — Barrette utilization</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M12-3_interstory_crosswind.png">
+<figcaption>FIG-M12-3 — Crosswind interstory profile</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M12-4_racking_profile.png">
+<figcaption>FIG-M12-4 — Racking vs component limits</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M12-5_computed_vs_bracket.png">
+<figcaption>FIG-M12-5 — Computed vs bracket</figcaption></figure>
+
+
+<div class="tier"><b>Honesty-tier notes:</b> Geology is the declared band (Tier-2 class); OV-2 borings = margin confirmation; OV-4 Osterberg + cyclic phase unchanged.</div>
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>

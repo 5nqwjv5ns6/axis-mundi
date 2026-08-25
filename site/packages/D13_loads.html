@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 13 — Load Derivation Package</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+
+<h2>Method</h2>
+<div>Gravity: M03 schedules (BOD §5) with M10 element takedown. Wind: M04 profiles (BOD §3 climate, D-H profile) -> M05 calibrated spectral chain (TPU Tier-2 aero DB, D-023/D-024 method; slot-fit reduction) -> ESWL sets at 1700/700-yr ULS and 50/10/1-yr service MRIs. Seismic: M06 ASCE 7-22 spectra (Fa=Fv=1.0 unmeasured Site B per §11.4.3), MRSA scaled 100% V_ELF, omega_v=1.5 demand-side.</div>
+
+<h2>Inputs</h2>
+<div>All declared values from BOD §2-§6; registered sources per docs/DATA_SOURCES.md; assumptions AS-001..AS-033 with classes.</div>
+
+<h2>Result</h2>
+<div>Total mass 5.589 Mt; T1 18.63 s; base demand table below.</div>
+
+
+<h2>Base demand set of record (banked C-V47-S)</h2>
+<table><tr><th>Case</th><th>Base shear [MN]</th><th>Base OTM [GN·m]</th></tr>
+<tr>
+<td>WX</td>
+<td>606.21</td>
+<td>431.97</td></tr><tr>
+<td>WY</td>
+<td>528.86</td>
+<td>440.36</td></tr><tr>
+<td>EX</td>
+<td>752.64</td>
+<td>62.98</td></tr><tr>
+<td>EY</td>
+<td>752.64</td>
+<td>62.98</td></tr></table>
+
+
+<figure><img src="../assets/figures/FIG-M04-1_profiles.png">
+<figcaption>FIG-M04-1 — Deaves-Harris profiles + AIJ Iu</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M05-1_vortex_map.png">
+<figcaption>FIG-M05-1 — Vortex critical-speed map per candidate vs P-10 margin</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M05-2_accel_comparison.png">
+<figcaption>FIG-M05-2 — 10-yr crosswind acceleration screening comparison</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M06-1_spectrum_modes.png">
+<figcaption>FIG-M06-1 — Spectra + modal periods</figcaption></figure>
+
+<figure><img src="../assets/figures/FIG-M06-2_shear_envelopes.png">
+<figcaption>FIG-M06-2 — Shear envelope truth table</figcaption></figure>
+
+
+<div class="tier"><b>Honesty-tier notes:</b> TPU aero DB and ground-motion anchors are Tier-2 (labeled; OV-1 confirms aeroelastic behavior). All spectra/profiles Tier-1 from BOD-declared parameters.</div>
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>

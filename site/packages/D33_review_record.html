@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 33 — Review Record: Adversarial Reports + Comment/Response</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+
+<h2>B-1 harness proof</h2>
+<div>The review harness demonstrated it CATCHES before its pass counted: 11 family injection tests (BM-18-3 generalized) each flag their characteristic error class and pass clean fixtures. The harness design itself surfaced and recorded a real methods distinction (CQC-combined RSA OTM is not statically consistent with combined shear).</div>
+
+<h2>B-2 clean pass</h2>
+<div>All 10 recompute families: 0 findings open. Spot-pulls, clause citations, figure cross-references: zero findings (tables below).</div>
+
+<h2>B-4 independent recomputation</h2>
+<div>Twin bands at the final state: T1 1.12% <= 10%, base reaction 4e-10 <= 5%, takedown 2e-15 <= 2% (spring boundary, D-049 exact condensation); hand-check equilibrium sweeps live in the harness (loads family).</div>
+
+<h2>Verification lanes</h2>
+<div>Fire lane: 6/6 topics adversarially verified (2 confirmed, 4 citation-precision corrections, zero value changes; D-052). Envelope lane: verdicts appended on completion (deliverable 11).</div>
+
+<h2>Test population</h2>
+<div>213 collected tests green at assembly; mypy --strict clean.</div>
+
+
+<h2>B-1 injected-defect evidence (each family flagged its characteristic error class before its clean pass counted)</h2>
+<table><tr><th>family</th><th>injected defect</th><th>test</th></tr>
+<tr>
+<td>loads</td>
+<td>sign flip on base shear; OTM unit x1e-3</td>
+<td>test_review_harness.py::TestLoadsFamily</td></tr><tr>
+<td>gravity</td>
+<td>takedown band pushed past 2%</td>
+<td>TestGravityFamily</td></tr><tr>
+<td>wind</td>
+<td>P-2 verdict kept green with 9.9 m drift</td>
+<td>TestWindFamily</td></tr><tr>
+<td>seismic</td>
+<td>all_converged claimed at 9/11</td>
+<td>TestSeismicFamily</td></tr><tr>
+<td>members</td>
+<td>stale exhibit max DCR 0.700</td>
+<td>TestMembersFamily</td></tr><tr>
+<td>foundation</td>
+<td>settlement written in m as mm</td>
+<td>TestFoundationFamily</td></tr><tr>
+<td>serviceability</td>
+<td>G1 ratio decoupled from its accel</td>
+<td>TestServiceabilityFamily</td></tr><tr>
+<td>fire</td>
+<td>protection thickness cm-as-m (x0.1)</td>
+<td>TestFireFamily</td></tr><tr>
+<td>systems</td>
+<td>VT group below its own 12% metric</td>
+<td>TestSystemsFamily</td></tr><tr>
+<td>robustness</td>
+<td>case DCR edited past the summary</td>
+<td>TestRobustnessFamily</td></tr><tr>
+<td>drawings</td>
+<td>schedule cell divergence + entity counts + audit</td>
+<td>test_m16_drawings.py (BM-16-1..3)</td></tr></table>
+
+<h2>Defect ledger (comment/response record): every defect root-caused -> fixed -> regression-locked -> restated; never averaged</h2>
+<table><tr><th>id</th><th>defect</th><th>resolution</th></tr>
+<tr>
+<td>D-048</td>
+<td>pseudo-time contamination of successive statics</td>
+<td>root-caused, setTime guards, restated clean; prior figures conservative-direction only</td></tr><tr>
+<td>D-049</td>
+<td>twin sprung-eigen driver corruption via 1e-6 regularization</td>
+<td>exact massless condensation; BM-18-4 regression-locked; band restated 12.4% -> 1.12% PASS</td></tr><tr>
+<td>D-050(i)</td>
+<td>stage sweep gated DMI/theta on total interstory</td>
+<td>racking basis restored per D-041; method correction in the sweep of record</td></tr><tr>
+<td>harness</td>
+<td>CQC OTM equilibrium-band false positive</td>
+<td>one-sided bound for RSA quantities; two-sided kept for static-equivalent ESWL — B-1 design lesson recorded</td></tr><tr>
+<td>D-052</td>
+<td>fire-lane research citation refinements (4)</td>
+<td>zero value changes; corrections recorded verbatim</td></tr></table>
+
+<h2>B-3 cross-cutting audits</h2>
+<table><tr><th>audit</th><th>S1</th><th>S2</th><th>S3/notes</th></tr>
+<tr>
+<td>registry orphans</td>
+<td>0</td>
+<td>0</td>
+<td>6,848 elements 100% checked; S2-C namespace = labeled Sprint-2 record</td></tr><tr>
+<td>BOD coverage</td>
+<td>0</td>
+<td>0</td>
+<td>P-1..P-13 all on the G2 dashboard</td></tr><tr>
+<td>assumptions class-A</td>
+<td>0</td>
+<td>0</td>
+<td>all carry sensitivity evidence</td></tr><tr>
+<td>OV completeness</td>
+<td>0</td>
+<td>0</td>
+<td>bands+consequences present (table form); regex flags adjudicated false-positive</td></tr><tr>
+<td>units docstrings</td>
+<td>0</td>
+<td>0</td>
+<td>107 S3 editorial flags dispositioned (M00 units = single conversion path)</td></tr><tr>
+<td>B-2 spot-pulls</td>
+<td>0</td>
+<td>0</td>
+<td>12/12 random elements fully traceable (seed 51)</td></tr><tr>
+<td>B-2 clause/xref</td>
+<td>0</td>
+<td>0</td>
+<td>16 criteria anchored; 41 images resolve; all PDFs present</td></tr></table>
+
+
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>

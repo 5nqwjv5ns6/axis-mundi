@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 1 — Basis of Design v2.x (as amended)</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+
+<h2>Provenance</h2>
+<div>BOD v2.0 with all logged amendments (D-028, D-032, D-035, D-041, D-044, D-046/D-047 stack + dual-rate population). M00 parser validates zero missing fields (Gate A-0 basis; re-validated every test run).</div>
+
+<h2>Document (verbatim)</h2>
+<div><pre style='white-space:pre-wrap;font-size:7.5pt'># BASIS OF DESIGN v2.0 — AXIS MUNDI (1,500 m)
+Status: DRAFT pending Gate A-0. All values below are the declared basis; edits
+after A-0 require a DECISION_LOG amendment. Source tags: [D]=declared,
+[C]=code value, [DB]=database, [OV]=open verification item.
+
+## 1. PROJECT DEFINITION
+- Architectural height: 1,500 m [D]. Highest occupied floor target: 1,320 m [D]
+  (decision D-3 may revise within 1,250–1,350 m).
+- Stories: ~340 total incl. mechanical/damper/crown levels [D].
+- Floor-to-floor: office 4.35 m, residential 3.85 m, hotel 3.85 m, retail/podium
+  6.0 m, mechanical 5.0 m, sky lobby 8.0 m [D].
+- Program stack (grade→crown) [AMENDED per DECISION_LOG D-046, Gate D-3
+  ratified]: retail/podium → residential → hotel → office →
+  observation/amenity → mechanical/damper/crown [D] (office-high:
+  comfort-mandated at 1,320 m per D-028 criteria + systems-enabling).
+- Population model [AMENDED per DECISION_LOG D-046]: DUAL-RATE — egress
+  rates (D-5 basis): office 12 m²/person, residential 45 m²/person net,
+  hotel 2 persons/key at 55 m²/key gross, retail 4 m²/person [C ASCE/IBC
+  egress basis]; VT-sizing rates (D-4 basis): diversified office 15
+  m²/person class [D pending CIBSE-table acquisition, gap register],
+  others unchanged.
+- Risk Category IV; Importance factors accordingly [C].
+
+## 2. REFERENCE SITE R-1 — "Great Lakes urban" (Toronto-class) [D]
+Chosen for: shallow competent shale bedrock, low-moderate seismicity,
+non-cyclonic wind climate, continental temperature range (stack effect + ice
+are honest penalties of this choice and are carried, not hidden).
+Site swap = edit §2 + §3, rerun Sprint 0 validation.
+
+### 2.1 Wind climate (3-s gust at 10 m, Exposure C basis) [D]
+| MRI | V3s (m/s) | Use |
+|---|---|---|
+| 1-mo | 18 | comfort screening |
+| 1-yr | 25 | comfort |
+| 10-yr | 33 | comfort (governing) |
+| 50-yr | 39 | drift / serviceability |
+| 700-yr | 45 | strength (RC IV base) |
+| 1700-yr | 48 | strength envelope |
+- Non-cyclonic; directionality: 16-sector Gumbel model, directional factors
+  0.85–1.00 [D]; conservative envelope permitted for early sprints.
+- Profile: Deaves–Harris. Terrain: z0 = 0.70 m (urban approach) enveloped with
+  z0 = 0.03 m (open) per direction; gradient height computed per model; mean
+  speed capped at gradient wind above zg. Turbulence intensity Iu(z) per
+  Deaves–Harris/AIJ form; NOTE low Iu at crown → coherent shedding case governs.
+- Air density ρ = 1.25 kg/m³ [D].
+
+### 2.2 Seismic hazard [D→C mapping]
+- Ss = 0.30 g, S1 = 0.075 g, TL = 6 s, Site Class B (rock). Site-specific
+  spectra: code-MCE_R shape as placeholder [OV: site-specific PSHA].
+- NLRHA suite: 11 pairs, spectrally matched 0.2T₁–2.0T₁ with long-period and
+  duration adequacy, from PEER NGA-West2 [DB].
+
+### 2.3 Ground model [D, OV: boring campaign]
+| Depth (m) | Stratum | Key properties |
+|---|---|---|
+| 0–6 | Fill / silty clay | ignore for capacity |
+| 6–22 | Dense glacial till | N60 40–80, E′ 80–150 MPa |
+| 22+ | Shale bedrock (Georgian Bay-class) | UCS 15–35 MPa, Em 1.5–5.0 GPa |
+- GWT −4 m. Barrette founding: −35 to −60 m in sound shale.
+- Design values: end bearing 6–10 MPa, rock-socket shaft 400–800 kPa [D, OV:
+  Osterberg tests, acceptance band = design value −0/+50%].
+
+### 2.4 Climate / other environmental [D]
+- T design: −26 °C to +36 °C. Interior 21 °C. Winter stack ΔT ≈ 47 K →
+  ≈ 1.65 Pa/m; whole-building theoretical Δp ≈ 2.2–2.5 kPa; segmentation per
+  §8 limits any zone stack to ≤ 650 Pa.
+- Ground snow 1.6 kPa (podium only). Atmospheric icing on crown/spire:
+  ice-accretion load case + ice-shedding hazard management plan required.
+
+## 3. CODES &amp; METHODOLOGY [C]
+IBC 2024 + ASCE 7-22 (loads), ACI 318-19 (concrete), AISC 360-22 (steel),
+AISC 341 (seismic steel), PBD per LATBSDC 2023 / PEER TBI v2.03.
+Wind design basis: analytical procedures NOT valid at this height → modal
+spectral method with AIJ RLB (2015) crosswind/torsional force spectra +
+Davenport/Solari alongwind [Tier-1], TPU HFFB database calibration [Tier-2],
+wind tunnel [Tier-3 OV-1]. Eurocode EN 1991-1-4 vortex methods as cross-check.
+
+## 4. MATERIALS [D/C]
+### 4.1 Concrete (fib MC2010 params: cement class R, RH_ext 70%, RH_int 50%, quartzite agg.)
+| Zone | Elev (m) | f'c walls/legs | f'c columns | Notes |
+|---|---|---|---|---|
+| Z1 | 0–500 | C120 | C120 SRC | pumpability relay 1 @ ~500 m [OV-3 trials] |
+| Z2 | 500–1000 | C100 | C100 SRC | relay 2 @ ~1000 m |
+| Z3 | 1000–1320 | C80 | C80 | |
+| Crown | 1320–1500 | steel | steel | |
+- Ecm per fib; creep φ(t,t0) and shrinkage εsh(t) per fib MC2010 full
+  formulation; AAEM aging coefficient χ = 0.8 default.
+- SC (steel-plate composite) walls: candidate Z1 high-demand cells [D].
+### 4.2 Steel: rebar 420/550 MPa (G60/G80); structural S460 crown, S690
+outrigger/merge chords; studs/embeds per AISC.
+### 4.3 Self-strain expectation [D, AMENDED per DECISION_LOG D-022]
+- Crown axial shortening class (CORE line, +30 yr): 900–1,200 mm, split:
+  construction-phase ≈ 920 mm (consumed by the M09 compensation table,
+  cast-long per story) + in-service increment ≈ 200 mm.
+- Core-vs-perimeter differential schedule per M09 outputs (belt-level
+  free differentials 8–41 mm class; locked system near-zero at belts).
+- P-12 movement systems verify against the IN-SERVICE portion and the
+  differential schedule, not the absolute crown value.
+
+## 5. GRAVITY LOADS [C ASCE 7 Tab 4.3-1 unless noted]
+| Occupancy | Live (kPa) | SDL finishes+MEP (kPa) |
+|---|---|---|
+| Office | 2.40 + 0.73 partitions | 1.70 |
+| Residential | 1.92 | 1.70 |
+| Hotel | 1.92 | 1.90 |
+| Retail / lobby / assembly | 4.79 | 2.00 |
+| Corridors / stairs / refuge | 4.79 | 1.20 |
+| Mechanical / damper | 7.20 + equipment schedule | 2.40 |
+| Observation | 4.79 | 2.00 |
+- Façade: 2.0 kPa on envelope area [D]. Live reduction per ASCE 7 §4.7.2.
+- Dead: computed from geometry + §4 densities (RC 24.5 kN/m³ + reinf allowance
+  1.0 kN/m³; steel 78.5 kN/m³). Self-weight closure tolerance 1%.
+- Mass expectation [D, AMENDED per DECISION_LOG D-022]: total D+SDL
+  4.0–4.8 Mt (base gravity 39–47 GN) at GFA ≈ 1.9 M m²; modal mass adds
+  the §9-consistent 0.5 L share. Foundation demand basis: gross base
+  pressure ≈ 3.4 MPa (within §2.3 end-bearing 6–10 MPa band; barrette
+  concentration checks at Gate G3).
+
+## 6. DAMPING [D — pre-registered]
+| Case | Inherent | Supplementary (designed, M13) | Total target |
+|---|---|---|---|
+| SLS wind (comfort/drift) | 1.0% | +2.0% | 3.0% |
+| ULS wind (strength) | 1.5% | +1.5% credited | 3.0% |
+| MCE seismic | 2.5% | per device model | — |
+Supplementary damping counted ONLY with a completed device design (D-3 pkg 20).
+
+## 7. PERFORMANCE CRITERIA (gate pass values)
+| ID | Criterion | Limit |
+|---|---|---|
+| P-1 | Member strength | DCR ≤ 1.00 all members, all combos |
+| P-2 | Deformation, 50-yr wind [AMENDED per DECISION_LOG D-041] | component-performance basis (ASCE PBWD Prestandard V1.1): stability by second-order analysis + P-9 λ ≥ 10; envelope/partition racking per P-3; Continuous-Occupancy peak drift within the PBWD-permitted H/200–H/300 band at the BOD extreme MRI (1700-yr), residual = 0; overall Δ/H is a REPORTED index vs the precedent band (1/500-class recommended-alternative only — no sourced hard limit exists for supertalls) |
+| P-3 | Interstory racking, 50-yr wind [AMENDED per DECISION_LOG D-041] | racking (DDI-class shear strain, V/GA basis pending G2 full-model DDI) ≤ 0.0025 (= h/400 equivalence) curtain-wall/drywall qualification per PBWD Table 7-1 + AAMA 501.4; elevator DMI ≤ 1/400 at 10-yr (Griffis Table 3) with storm protocol per PBWD C7.2 |
+| P-4 | Peak accel at criterion locations [AMENDED D-028] | 1-yr peak ≤ ISO 10137 Annex D curve at computed f₁ (office 0.06·f^−0.4453 m/s²; residence = 2/3 × office; at f₁ = 0.053 Hz ≈ 15.1 milli-g residential / ≤ 22.6 office; conservative clamp 14.3/21.4 = printed 0.06 Hz endpoint); hotel guestrooms = residence class; observation = office class (mapped, not invented); 10-yr companion check = 1.677 × 1-yr (M&amp;P 1992 scaling); ISO 6897 5-yr RMS cross-check reported |
+| P-5 | Torsional velocity, 10-yr | ≤ 3.0 milli-rad/s |
+| P-6 | NLRHA MCE_R | mean story drift ≤ 3.0%; residual ≤ 1.0%; coupling-beam rot ≤ 0.06 rad; wall shear force-controlled at 1.5× mean; confined strain limits per LATBSDC |
+| P-7 | Foundation [AMENDED per DECISION_LOG D-044] | distortion/tilt-governed (sourced basis: EC7 Annex H, Skempton–MacDonald/Bjerrum, Zhang &amp; Ng via Poulos 2016; ISSMGE CPRF: project-defined): angular distortion ≤ 1/1000 (height-tightened class); tilt ≤ 1/2000 (retained, tighter than sourced); TOTAL settlement = REPORTED project index (computed C-V47-S values; Frankfurt precedent >100 mm tolerated; Zhang &amp; Ng tolerable 106 / intolerable 349 mm band) with services/interface design consequence carried to P-12-class detailing + settlement monitoring per CPRF GC3 |
+| P-8 | Robustness | any single megacolumn / leg-segment / sky-bridge chord removal: bridging DCR ≤ 2.0, no progressive spread |
+| P-9 | Stability | λ_buckling ≥ 10 (M18); P-Δ stability index θ ≤ 0.05 per story |
+| P-10 | Vortex lock-in [AMENDED per DECISION_LOG D-032] | response-based: crosswind response computed across the full wind-speed range up to 1.2× design speed at every height band — including THROUGH lock-in bands — remains within P-2/P-4 limits, using a documented lock-in amplification model (EN 1991-1-4 Annex E Approach-2 / Vickery-Basu class, parameters swept over the published section-class range); net aerodynamic damping non-negativity is an OV-1 aeroelastic confirmation item |
+| P-11 | Construction stages | every interim state satisfies P-1…P-3 at stage-appropriate MRI (10-yr during construction) |
+| P-12 | Movement systems [AMENDED per DECISION_LOG D-041] | elevators/façade/risers rated for ±11.0 m crown excursion (computed 50-yr crosswind 8.55 m × 1.2 margin + non-monotonic response-vs-MRI note; stale ±3.0 m P-2-derived rating retired with audit) + shortening schedule + storm operating protocol (slow → park → shutdown per PBWD C7.2) |
+| P-13 | Damping reliability [ADDED per DECISION_LOG D-035] | earned ζ is load-bearing (P-4/P-10): TSD array N+1 within-array redundancy (any single tank out ⇒ 1-yr accel ≤ 23.0 milli-g, inside gate); simultaneous full-array outage prohibited outside monitored low-wind windows (consequence 31.8 milli-g > gate; all-devices-off Row-1 bound 50.3 milli-g); availability ≥ 99% per band-year, continuously monitored (TSD water level + screen state, damper condition via BMS); inspection: distributed dampers annually + post-event, TSD levels quarterly; device properties re-verified per OV-5 |
+
+## 8. SYSTEMS BASIS [D]
+- VT: 4 stacked zones; sky lobbies ≈ 375 / 750 / 1,125 m; shuttle double-deck
+  or ropeless multi-car; 5-min peak handling ≥ 12% zone population; avg wait
+  ≤ 30 s office peak. Rope-sway: rope pendulum periods separated ≥ 20% from
+  T₁ and T₂.
+- Egress: refuge every ~20 stories sized for zone; occupant-evacuation
+  elevators as primary component; full-building egress model required.
+- Water: max zone static pressure ≤ 1.6 MPa → plant/tank interval ≤ ~150 m.
+- Shaft segmentation at each sky lobby (stack control).
+
+## 9. LOAD COMBINATIONS [C]
+ASCE 7-22 §2.3 strength set with W from ESWL (700/1700-yr); service set with
+50-yr W; PBD: 1.0D + 0.5L(exp) + MCE_R (NLRHA). Self-strain (creep/shrinkage/
+settlement/thermal) per §2.3.4 with staged-analysis internal forces. Pattern
+live at transfers/outriggers. Construction stage combos per P-11.
+
+## 10. ANALYSIS REQUIREMENTS
+Cracked stiffness per ACI 318 §6.6.3.1 (walls 0.75/0.35 Ig SLS/ULS flexure,
+columns 0.70, beams 0.35, coupling beams 0.30 [D]); P-Δ always on; ≥ 30 modes
+or 95% mass; staged construction with fib time functions for all gravity-path
+results; foundation springs from M12 (iterated, Gate G3).
+
+## 11. OPEN VERIFICATION REGISTER (initial)
+OV-1 wind tunnel (HFFB + aeroelastic + pressure taps): acceptance = database-
+predicted 10-yr accel within −20/+30% band, base moments ±15%.
+OV-2 site PSHA + borings: within declared §2.2/§2.3 bands.
+OV-3 pump trials C120/C100 to relay heights. OV-4 Osterberg pile tests (§2.3).
+OV-5 damper device full-scale test. OV-6 façade performance mockup.
+</pre></div>
+
+
+
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>

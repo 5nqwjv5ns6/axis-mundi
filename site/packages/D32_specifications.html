@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 32 — Specifications (Concrete/Steel/SC/Façade/Dampers/SHM)</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+
+<h2>SPEC-03 Concrete</h2>
+<div>Zone grades per BOD §4.1 (table below); fib MC2010 creep/shrinkage basis with the M09 staged analysis of record; pumping verification to relay heights 500/1,000 m by OV-3 trials (C120/C100 nozzle rheology spec); wall axis distances >= 60 mm primary (fire, AS-034); compensation program per S-601.</div>
+
+<h2>SPEC-05 Structural steel</h2>
+<div>Crown zone + belt/outrigger steel S460/S690 per BOD §4.2; belt diagonals per AS-020 basis (0.2 m² class, delayed-lock splices per S-601 lock plan); COOLING-PHASE connection requirement (D-052 record): ductile end-plate detailing + explicit tying check at the cooled state (SCI P288 basis); spray protection 13 mm class per D23 schedule, manufacturer data supersedes AS-034(iv).</div>
+
+<h2>SPEC-08 Façade</h2>
+<div>Performance spec per deliverable 11: C&C pressures on the D-053 corrected GCp set (Tier-2, SRC-ASCE-CC acquisition open); AAMA 501.4 racking test class; stack joints 25-40 mm engineered per bay; OV-6 mockup gates procurement.</div>
+
+<h2>SPEC-13 Dampers</h2>
+<div>Crown TSD array (2,600 t class, 5/6 redundancy) + distributed viscous bands 387/750/1,125 m per M13 record; AS-033 CONSTRUCTION DAMPING PLAN is a construction-sequence REQUIREMENT (commissioning <= 100 m behind construction; temporary tuned tanks from 1,100 m); OV-5 device tests + tank re-tuning verification; P-13 outage operations per D-035.</div>
+
+<h2>SPEC-17 SHM / monitoring</h2>
+<div>CPRF GC3-class settlement monitoring (D-044 consequence): footprint levelling network + tilt; damper performance monitoring (P-13 ops); construction-stage modal tracking against the sweep of record (S-601 stages; AS-033 zeta verification); wind-response monitoring feeding the OV-1 adjudication set.</div>
+
+<h2>SPEC-32-SI Settlement interfaces</h2>
+<div>Entrance datum, flexible utility connections, elevator pit datum at the 250 mm interface class per the S10 clause of record (outputs/calc_packages/SPEC-32_settlement_interfaces.md).</div>
+
+
+<h2>Concrete zone grades (BOD §4.1)</h2>
+<table><tr><th>zone</th><th>grade</th><th>elevation [m]</th></tr>
+<tr>
+<td>Z1</td>
+<td>C120</td>
+<td>0-500</td></tr><tr>
+<td>Z2</td>
+<td>C100</td>
+<td>500-1000</td></tr><tr>
+<td>Z3</td>
+<td>C80</td>
+<td>1000-1320</td></tr><tr>
+<td>Crown</td>
+<td>steel zone</td>
+<td>1320-1500</td></tr></table>
+
+
+
+<div class="tier"><b>Honesty-tier notes:</b> Every clause traces to a BOD section, a logged decision, or a registered assumption with its supersession rule (contractor/manufacturer data); OV items gate the physical verifications.</div>
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>

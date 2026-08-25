@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 11 — Façade System Drawings + Performance Spec</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+<h2>Criteria of record (with amendment history)</h2>
+<table><tr><th>Criterion</th><th>BOD clause</th>
+<th>Amendment trail</th><th>Value</th><th>Limit</th>
+<th>Verdict</th></tr>
+<tr><td>C&C corner suction (zone 5)</td>
+<td>ASCE 7-22 Fig 30.4-1 family + GCpi Table 26.13-1</td><td>envelope lane (D-051 A-4); Tier-2 labeled, TPU anchor</td><td>-4.57 kPa at tip</td>
+<td>mockup-tested (OV-6)</td><td>SPEC</td></tr><tr><td>Racking accommodation</td>
+<td>BOD §7 P-3 (D-041 racking basis)</td><td>D-041; AAMA 501.4-18 test class</td><td>8.62e-05</td>
+<td>0.0025 DDI</td><td>PASS (~30x margin)</td></tr>
+</table>
+
+<h2>Pressure basis</h2>
+<div>ASCE 7-22 Figure 30.4-1 family (h > 60 ft Directional wall GCp; Tier-2 endpoint set with licensed-print confirmation pending — SRC-ASCE-CC), TPU tap database as the project-specific anchor (AS-013 family); AIJ-RLB WC = qH(Cpe_hat - Cpi*) companion basis recorded. Edge strip a = 9.9 m at the z1 plan; corner zone-5 suction governs procurement testing.</div>
+
+<h2>Movement performance</h2>
+<div>The façade shall accommodate the movement-demand table below at every story module without loss of air/water performance (AAMA 501.4 at the specified drift class; AAMA 501.7 vertical); PBWD DDI 0.0025 basis per D-041 — the record racking demand is ~30x inside it.</div>
+
+<h2>Verification</h2>
+<div>OV-6 façade performance mockup: pressure/movement cycles per the schedule; consequence-if-outside = detail revision + package 11 re-issue (OPEN_VERIFICATION register).</div>
+
+<h2>Drawings</h2>
+<div>Façade zone map and stack-joint details issue on the A-series at shop-drawing stage; the S-401 bank openings and slot bands set the cladding interface geometry of record.</div>
+
+
+<h2>C&C design pressure schedule (1700-yr BOD ULS MRI; 12 m2 panel; enclosed GCpi +-0.18 adverse) [kPa]</h2>
+<table><tr><th>z [m]</th><th>q(z)</th><th>zone 4 +</th><th>zone 4 -</th><th>zone 5 - (corner)</th></tr>
+<tr>
+<td>10</td>
+<td>0.62</td>
+<td>+0.56</td>
+<td>-0.60</td>
+<td>-0.94</td></tr><tr>
+<td>100</td>
+<td>1.26</td>
+<td>+1.14</td>
+<td>-1.21</td>
+<td>-1.90</td></tr><tr>
+<td>375</td>
+<td>1.84</td>
+<td>+1.67</td>
+<td>-1.77</td>
+<td>-2.79</td></tr><tr>
+<td>750</td>
+<td>2.32</td>
+<td>+2.10</td>
+<td>-2.23</td>
+<td>-3.51</td></tr><tr>
+<td>1000</td>
+<td>2.58</td>
+<td>+2.33</td>
+<td>-2.48</td>
+<td>-3.91</td></tr><tr>
+<td>1320</td>
+<td>2.87</td>
+<td>+2.59</td>
+<td>-2.76</td>
+<td>-4.34</td></tr><tr>
+<td>1500</td>
+<td>3.01</td>
+<td>+2.72</td>
+<td>-2.90</td>
+<td>-4.57</td></tr></table>
+
+<h2>Movement demand of record per story module</h2>
+<table><tr><th>component</th><th>demand</th><th>basis</th></tr>
+<tr>
+<td>In-plane racking (50-yr)</td>
+<td>8.62e-05 rad (0.34 mm/story)</td>
+<td>V/GA of record (D-041); AAMA 501.4 test class 0.010 x story >> demand</td></tr><tr>
+<td>Post-installation shortening</td>
+<td>1.5 mm/story allowance</td>
+<td>Concrete Society/STRUCTURE class range 1-5 mm; compensated per S-601 (crown totals: CORE 1018 mm, PW 883 mm, MC 977 mm)</td></tr><tr>
+<td>Thermal (aluminum frame)</td>
+<td>7.5 mm/story</td>
+<td>alpha 23e-6/K x 82 K surface range x 4.0 m (AAMA MCWM-1-89 1.07.A)</td></tr><tr>
+<td>Slab-edge live-load deflection</td>
+<td>L/360 class at the lease-span edge</td>
+<td>SCGMA/SCI summation convention (verified worked example totals 32-34.5 mm/storey incl. this term)</td></tr><tr>
+<td>Stack joint (sum + tolerance)</td>
+<td>25-40 mm class (engineered per bay)</td>
+<td>AAMA summation convention: racking + shortening + thermal + slab deflection + 3 mm tolerance class; SCI worked-example class range (D-053 verify)</td></tr></table>
+
+
+
+<div class="tier"><b>Honesty-tier notes:</b> GCp endpoints Tier-2 pending licensed-copy confirmation (research lane flagged honestly); AIJ comparison recorded; movement allowances class-values superseded by the façade contractor's engineered system (OV-6 gates).</div>
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>

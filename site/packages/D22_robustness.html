@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 22 — Robustness / Progressive Collapse Report</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+<h2>Criteria of record (with amendment history)</h2>
+<table><tr><th>Criterion</th><th>BOD clause</th>
+<th>Amendment trail</th><th>Value</th><th>Limit</th>
+<th>Verdict</th></tr>
+<tr><td>P-8 bridging DCR</td>
+<td>BOD §7 P-8</td><td>original (UFC 4-023-03 Chg 4 / GSA DCR ≤ 2.0)</td><td>0.510</td>
+<td><= 2.0</td><td>PASS</td></tr>
+</table>
+
+<h2>Method</h2>
+<div>M15: UFC 4-023-03 Change 4 alternate path (G_ND = 1.2D + 0.5L, T/10 dynamic release, removal elevations per 3-2.9.2.2) + GSA DCR <= 2.0 with QCE expected-unfactored capacities; staged initial state; belt-removal branch with fuse release.</div>
+
+<h2>Result</h2>
+<div>Max bridging DCR 0.510 (core-pier-mid); no spread in any case.</div>
+
+
+<h2>Removal case matrix</h2>
+<table><tr><th>case</th><th>max bridging DCR</th><th>verdict</th></tr>
+<tr>
+<td>mega-first-story</td>
+<td>0.355</td>
+<td>PASS</td></tr><tr>
+<td>mega-above-Z1Z2-splice</td>
+<td>0.168</td>
+<td>PASS</td></tr><tr>
+<td>mega-mid-height</td>
+<td>0.202</td>
+<td>PASS</td></tr><tr>
+<td>mega-below-crown</td>
+<td>0.067</td>
+<td>PASS</td></tr><tr>
+<td>core-pier-mid</td>
+<td>0.510</td>
+<td>PASS</td></tr><tr>
+<td>belt-chord-750</td>
+<td>0.425</td>
+<td>PASS</td></tr></table>
+
+
+<figure><img src="../assets/figures/FIG-M15-1_removal_matrix.png">
+<figcaption>FIG-M15-1 — Removal matrix</figcaption></figure>
+
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>

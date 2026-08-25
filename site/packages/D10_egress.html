@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+body { font-family: Helvetica, Arial, sans-serif; font-size: 10pt;
+       margin: 24mm; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; }
+h2 { font-size: 12pt; margin-top: 14pt; }
+table { border-collapse: collapse; width: 100%; font-size: 8.5pt;
+        margin: 6pt 0; }
+th, td { border: 1px solid #999; padding: 2pt 4pt; text-align: left; }
+th { background: #eee; }
+.stamp { color: #b03030; font-weight: bold; }
+.meta { color: #555; font-size: 8.5pt; }
+figure { margin: 8pt 0; } img { max-width: 100%; }
+figcaption { font-size: 8pt; color: #555; }
+.tier { background: #f6f2e7; padding: 4pt 6pt; font-size: 8.5pt; }
+</style></head><body>
+<h1>Deliverable 10 — Life-Safety & Egress Report</h1>
+<p class="meta">AXIS MUNDI — 1,500 m · Rev g4-review-signed · 2026-08-17 ·
+Basis BOD v2.0 (as amended per DECISION_LOG)</p>
+<p class="stamp">ISSUED FOR SUBMITTAL — subject to Open Verification Register</p>
+
+<h2>Criteria of record (with amendment history)</h2>
+<table><tr><th>Criterion</th><th>BOD clause</th>
+<th>Amendment trail</th><th>Value</th><th>Limit</th>
+<th>Verdict</th></tr>
+<tr><td>D-5 phased egress</td>
+<td>BOD §8 (egress)</td><td>D-047 (sourced phased basis: fire floor + 2 adjacent; full-catchment reported)</td><td>9.3-10.8 min</td>
+<td><= 15 min</td><td>PASS</td></tr>
+</table>
+
+<h2>Method</h2>
+<div>SFPE hydraulic model (BM-14-2 benchmarked); phased alarm-zoning basis (registered source set); refuge sizing GB 50016 0.2 m²/p; full-building elevator-assisted evacuation reported.</div>
+
+<h2>Result</h2>
+<div>Phased 9.3-10.8 min all zones (<= 15-min target); full-building 50 min <= 60-min RSET class (Taipei precedent).</div>
+
+
+<h2>Phased egress by zone (sourced basis: fire floor + 2 adjacent)</h2>
+<table><tr><th>zone</th><th>stairs</th><th>phased catchment</th><th>t phased [min]</th><th>t full-catchment [min] (REPORTED)</th></tr>
+<tr>
+<td>1</td>
+<td>8</td>
+<td>1282</td>
+<td>10.8</td>
+<td>25.0</td></tr><tr>
+<td>2</td>
+<td>6</td>
+<td>467</td>
+<td>9.5</td>
+<td>16.4</td></tr><tr>
+<td>3</td>
+<td>6</td>
+<td>499</td>
+<td>9.6</td>
+<td>17.0</td></tr><tr>
+<td>4</td>
+<td>6</td>
+<td>377</td>
+<td>9.3</td>
+<td>14.9</td></tr></table>
+
+
+<figure><img src="../assets/figures/FIG-M14-2_egress_waterfall.png">
+<figcaption>FIG-M14-2 — Egress waterfall</figcaption></figure>
+
+
+<p class="meta">Compiled by M17 from module outputs + registry
+queries (CLAUDE.md #2: every number traceable; a package with an
+untraceable number fails its gate).</p>
+</body></html>
