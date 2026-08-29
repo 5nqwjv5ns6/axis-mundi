@@ -1,4 +1,4 @@
-# AXIS MUNDI — public record display (display-1.1, A-35 visual campaign)
+# AXIS MUNDI — public record display (display-2.0, A-35 visual campaign)
 
 Serve locally:
 

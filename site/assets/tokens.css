@@ -20,6 +20,15 @@ header.tb .proj{font-size:1.05rem;font-weight:700}
 header.tb .tag{color:var(--line);font-size:.8rem}
 .stamp{font-size:.72rem;color:var(--ink);border:1px solid var(--ink);
   padding:2px 8px;letter-spacing:.04em}
+nav.xnav{background:#0b0c0e;color:#e8e5de;display:flex;gap:1.1rem;
+align-items:baseline;padding:10px 16px;font-size:13px}
+nav.xnav .wordmark{font-family:'Archivo Narrow','Arial Narrow',
+'Avenir Next Condensed',sans-serif;font-weight:600;
+text-transform:uppercase;letter-spacing:0.12em;font-size:14px}
+nav.xnav a{color:#8a8f98;text-decoration:none}
+nav.xnav a.on,nav.xnav a:hover{color:#e8e5de}
+nav.xnav .xd{margin-left:auto;color:#8a8f98;font-size:10.5px;
+max-width:52ch;text-align:right;line-height:1.3}
 nav.sheetnav{border-bottom:1px solid var(--line);padding:6px 16px;
   display:flex;flex-wrap:wrap;gap:2px 14px;font-size:.8rem}
 nav.sheetnav a{text-decoration:none}
